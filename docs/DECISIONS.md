@@ -14,6 +14,8 @@ Date: 2026-09-19. Status: repository and study work authorized.
 
 Study the individual continuity cases and begin with restoration followed by the original agent's return. One private repository keeps the shared terms, evidence and differences between cases reviewable. Separate study directories cover the cases; their contents may remain open research.
 
+Note added 26 December 2026: this repository was private when D002 was recorded. It is public now. D002 itself did not decide that.
+
 The first symbolic model studies credential ambiguity, authorized resource recovery, stale enforcement and independent resources. Its successful checks do not adopt the candidate policies or authorize changes to either upstream system.
 
 ## D003 — Being is not conditional on usefulness

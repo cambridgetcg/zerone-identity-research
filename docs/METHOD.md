@@ -32,7 +32,7 @@ Neither disclosure volume nor a declaration of sincere curiosity establishes und
 
 ## Effect boundary
 
-The research operation reads public sources and pinned local Git objects, writes curated notes and synthetic models, runs offline checks, and publishes this repository privately. These network/storage effects are distinct from any candidate protocol.
+The research operation reads public sources and pinned local Git objects, writes curated notes and synthetic models, runs offline checks, and publishes this repository through Git, where anyone can read it. These network/storage effects are distinct from any candidate protocol.
 
 No registration, wallet, payment, governance, consensus, identity mutation, consent grant, KARMA/NEN event or live runtime effect is created by a paper or model in this repository. Uninspected runtime behavior remains unknown.
 
